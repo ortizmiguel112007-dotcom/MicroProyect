@@ -1,0 +1,62 @@
+:root {
+    --app-accent: #2563eb;
+}
+
+body {
+    background-color: #f1f5f9;
+    min-height: 100vh;
+}
+
+.navbar.bg-primary {
+    background-color: var(--app-accent) !important;
+}
+
+.search-box {
+    max-width: 380px;
+    width: 100%;
+}
+
+.card {
+    border-radius: 0.9rem;
+}
+
+.table thead th {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+.modal-content {
+    border: 0;
+    border-radius: 0.9rem;
+}
+
+.modal-header {
+    border-bottom: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    border-radius: 0.9rem 0.9rem 0 0;
+}
+
+.modal-footer {
+    border-top: 1px solid #e2e8f0;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.password-hint {
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+.empty-row td {
+    padding: 2.5rem 1rem;
+}
